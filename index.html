@@ -65,13 +65,19 @@
         <span class="inline-flex items-center justify-center w-2 h-2 rounded-full bg-brand-gold"></span>
         <span id="topBarPromise">FREE delivery on bulk orders from <strong>20 kg</strong> &bull; Nairobi</span>
       </div>
-      <div class="flex items-center gap-3">
-        <a href="tel:+254758728827" class="hover:text-brand-gold transition-colors font-medium">+254 758 728827</a>
+      <div class="flex items-center gap-2.5">
+        <a id="topBarCallLink" href="tel:+254758728827" class="hover:text-brand-gold transition-colors font-medium">+254 758 728827</a>
         <span class="opacity-40">|</span>
         <button id="shareCatalogBtn" type="button" class="hover:text-brand-gold transition-colors font-medium inline-flex items-center gap-1">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z"/></svg>
-          Share
+          <span id="shareBtnLabel">Share</span>
         </button>
+        <span class="opacity-40">|</span>
+        <!-- Language Toggle EN / SW -->
+        <div class="inline-flex items-center rounded-full bg-black/25 p-0.5 text-[11px] font-bold" role="group" aria-label="Language switcher">
+          <button id="langEnBtn" type="button" class="px-2 py-0.5 rounded-full bg-brand-gold text-brand-ink transition-all">EN</button>
+          <button id="langSwBtn" type="button" class="px-2 py-0.5 rounded-full text-white/85 hover:text-white transition-all">SW</button>
+        </div>
       </div>
     </div>
   </div>
@@ -94,26 +100,26 @@
             </svg>
           </div>
           <div>
-            <div class="inline-flex items-center gap-1.5 bg-brand-gold text-brand-ink text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-1.5">
+            <div id="heroBadge" class="inline-flex items-center gap-1.5 bg-brand-gold text-brand-ink text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-1.5">
               Premium Quality
             </div>
             <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
               NAIROBI KUKU HUB
             </h1>
-            <p class="text-white/90 text-sm sm:text-base mt-1 max-w-md">
+            <p id="heroSubtitle" class="text-white/90 text-sm sm:text-base mt-1 max-w-md">
               Whole chicken &amp; fresh cuts stocked in all sizes to fit your exact kitchen or bulk business needs.
             </p>
           </div>
         </div>
 
         <div class="flex flex-wrap items-center gap-2.5">
-          <a href="tel:+254758728827" class="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur text-white font-semibold text-sm px-4 py-2.5 rounded-xl border border-white/25 transition-all">
+          <a id="heroCallLink" href="tel:+254758728827" class="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur text-white font-semibold text-sm px-4 py-2.5 rounded-xl border border-white/25 transition-all">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
-            Call Now
+            <span id="heroCallLabel">Call Now</span>
           </a>
           <button id="openCartHeroBtn" type="button" class="inline-flex items-center justify-center gap-2 bg-brand-wa hover:bg-brand-waDark text-white font-bold text-sm px-4 py-2.5 rounded-xl shadow-md transition-all">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-            Order on WhatsApp
+            <span id="heroOrderLabel">Order on WhatsApp</span>
           </button>
         </div>
       </div>
@@ -168,7 +174,7 @@
     </section>
 
     <div id="emptySearchState" class="hidden text-center py-12 bg-white rounded-2xl border border-stone-200">
-      <p class="text-stone-600 font-medium">No cuts match your search.</p>
+      <p id="emptySearchMsg" class="text-stone-600 font-medium">No cuts match your search.</p>
       <button id="resetFilterBtn" type="button" class="mt-3 text-sm font-semibold text-brand-red hover:underline">
         Show all cuts
       </button>
@@ -177,28 +183,32 @@
     <!-- Quick Info & Contact Strip -->
     <section class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
       <div class="bg-white rounded-2xl p-4 card-shadow border border-stone-100">
-        <div class="text-brand-red font-bold text-xs uppercase tracking-wider mb-1">All Sizes Stocked</div>
-        <p class="text-sm text-stone-700">We stock all chicken sizes to fit your exact restaurant, shop, or household needs.</p>
+        <div id="infoTitle1" class="text-brand-red font-bold text-xs uppercase tracking-wider mb-1">All Sizes Stocked</div>
+        <p id="infoDesc1" class="text-sm text-stone-700">We stock all chicken sizes to fit your exact restaurant, shop, or household needs.</p>
       </div>
       <div class="bg-white rounded-2xl p-4 card-shadow border border-stone-100">
-        <div class="text-brand-red font-bold text-xs uppercase tracking-wider mb-1">Bulk Delivery</div>
+        <div id="infoTitle2" class="text-brand-red font-bold text-xs uppercase tracking-wider mb-1">Bulk Delivery</div>
         <p id="footerDeliveryText" class="text-sm text-stone-700">Enjoy <strong>FREE delivery</strong> across Nairobi on all bulk orders starting from <strong>20 kg</strong>.</p>
       </div>
       <div class="bg-white rounded-2xl p-4 card-shadow border border-stone-100">
-        <div class="text-brand-red font-bold text-xs uppercase tracking-wider mb-1">Direct Line</div>
-        <p class="text-sm text-stone-700">
-          Call: <a href="tel:+254758728827" class="font-semibold text-brand-ink hover:text-brand-red">+254 758 728827</a><br />
-          WhatsApp: <a href="https://wa.me/254180366788" target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-wa hover:underline">+254 180 366788</a>
+        <div id="infoTitle3" class="text-brand-red font-bold text-xs uppercase tracking-wider mb-1">Direct Line</div>
+        <p class="text-sm text-stone-700 space-y-0.5">
+          <span class="block"><span id="labelCall">Call</span>: <a id="footerCallLink" href="tel:+254758728827" class="font-semibold text-brand-ink hover:text-brand-red">+254 758 728827</a></span>
+          <span class="block">WhatsApp: <a id="footerWaLink" href="https://wa.me/254180366788" target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-wa hover:underline">+254 180 366788</a></span>
         </p>
+        <a id="storeDirectionsBtn" href="#" target="_blank" rel="noopener noreferrer" class="hidden mt-2.5 inline-flex items-center gap-1.5 text-xs font-bold text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-200 px-3 py-1.5 rounded-lg transition-all">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+          <span id="storeDirectionsLabel">Get Directions to Store</span>
+        </a>
       </div>
     </section>
 
     <!-- Storefront Footer with Discreet Owner Admin Access -->
     <footer class="mt-8 pt-4 border-t border-stone-200/80 flex flex-wrap items-center justify-between gap-2 text-xs text-stone-500">
-      <span>&copy; Nairobi Kuku Hub &bull; Fresh Poultry Delivery in Nairobi</span>
+      <span id="footerCopyright">&copy; Nairobi Kuku Hub &bull; Fresh Poultry Delivery in Nairobi</span>
       <button id="openAdminBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg hover:bg-stone-200/70 hover:text-brand-ink transition-colors font-medium">
         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
-        Owner Admin
+        <span id="ownerAdminLabel">Owner Admin</span>
       </button>
     </footer>
   </main>
@@ -217,7 +227,7 @@
           </div>
         </div>
         <div class="inline-flex items-center gap-1.5 bg-brand-wa text-white font-bold text-xs sm:text-sm px-3.5 py-2 rounded-xl shrink-0">
-          <span>Review Order</span>
+          <span id="reviewOrderLabel">Review Order</span>
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
         </div>
       </button>
@@ -230,7 +240,7 @@
       <div class="px-5 py-4 border-b border-stone-100 flex items-center justify-between bg-brand-cream/60">
         <div>
           <h3 id="cartModalTitle" class="font-extrabold text-lg text-brand-ink">Your WhatsApp Order</h3>
-          <p class="text-xs text-stone-500">Nairobi Kuku Hub &bull; +254 180 366788</p>
+          <p id="drawerWaSubtitle" class="text-xs text-stone-500">Nairobi Kuku Hub &bull; +254 180 366788</p>
         </div>
         <button id="closeCartBtn" type="button" class="w-9 h-9 rounded-full bg-stone-200/70 hover:bg-stone-300 flex items-center justify-center text-stone-700" aria-label="Close order drawer">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
@@ -248,15 +258,15 @@
 
         <div id="cartTotalsBox" class="bg-stone-50 rounded-xl p-3.5 border border-stone-200/80 text-sm space-y-1.5 hidden">
           <div class="flex justify-between">
-            <span class="text-stone-600">Total Weight</span>
+            <span id="labelTotalWeight" class="text-stone-600">Total Weight</span>
             <span id="drawerTotalKg" class="font-bold">0 kg</span>
           </div>
           <div class="flex justify-between">
-            <span class="text-stone-600">Delivery</span>
+            <span id="labelDelivery" class="text-stone-600">Delivery</span>
             <span id="drawerDeliveryCost" class="font-semibold text-stone-700">Confirm on WhatsApp</span>
           </div>
           <div class="flex justify-between pt-1.5 border-t border-stone-200">
-            <span class="font-bold text-brand-ink">Estimated Total (KES)</span>
+            <span id="labelEstTotal" class="font-bold text-brand-ink">Estimated Total (KES)</span>
             <span id="drawerTotalKes" class="font-extrabold text-brand-red">Quote on WhatsApp</span>
           </div>
         </div>
@@ -265,49 +275,63 @@
         <div class="space-y-3 pt-1">
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
-              <label for="customerName" class="block text-xs font-semibold text-stone-700 mb-1">Your Name / Business</label>
+              <label id="lblCustomerName" for="customerName" class="block text-xs font-semibold text-stone-700 mb-1">Your Name / Business</label>
               <input id="customerName" type="text" placeholder="e.g. Mama Njeri Kitchen" class="w-full px-3 py-2 text-sm rounded-xl border border-stone-300 focus:outline-none focus:ring-2 focus:ring-brand-red/30 focus:border-brand-red" />
             </div>
             <div>
-              <label for="deliveryArea" class="block text-xs font-semibold text-stone-700 mb-1">Delivery Address <span class="text-brand-red">*</span></label>
+              <label id="lblDeliveryAddr" for="deliveryArea" class="block text-xs font-semibold text-stone-700 mb-1">Delivery Address <span class="text-brand-red">*</span></label>
               <input id="deliveryArea" type="text" placeholder="e.g. Eastleigh, 6th St, Shop 4" class="w-full px-3 py-2 text-sm rounded-xl border border-stone-300 focus:outline-none focus:ring-2 focus:ring-brand-red/30 focus:border-brand-red" />
             </div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
-              <label for="customerPhone" class="block text-xs font-semibold text-stone-700 mb-1">Phone Number <span class="text-brand-red">*</span></label>
+              <label id="lblPhone" for="customerPhone" class="block text-xs font-semibold text-stone-700 mb-1">Phone Number <span class="text-brand-red">*</span></label>
               <input id="customerPhone" type="tel" inputmode="tel" placeholder="e.g. +254 712 345 678" class="w-full px-3 py-2 text-sm rounded-xl border border-stone-300 focus:outline-none focus:ring-2 focus:ring-brand-red/30 focus:border-brand-red" />
             </div>
             <div>
-              <label for="backupPhone" class="block text-xs font-semibold text-stone-700 mb-1">Backup Phone Number</label>
+              <label id="lblBackupPhone" for="backupPhone" class="block text-xs font-semibold text-stone-700 mb-1">Backup Phone Number</label>
               <input id="backupPhone" type="tel" inputmode="tel" placeholder="e.g. +254 700 000 000" class="w-full px-3 py-2 text-sm rounded-xl border border-stone-300 focus:outline-none focus:ring-2 focus:ring-brand-red/30 focus:border-brand-red" />
             </div>
           </div>
 
-          <!-- Google Maps Pin Location Block -->
-          <div class="bg-blue-50/70 border border-blue-200/80 rounded-2xl p-3 space-y-2">
+          <!-- Upgraded Google Maps Pin Location Block -->
+          <div class="bg-blue-50/75 border border-blue-200 rounded-2xl p-3.5 space-y-2.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="text-xs font-bold text-blue-950 inline-flex items-center gap-1.5">
                 <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
-                Google Maps Delivery Pin
+                <span id="lblMapsBlock">Google Maps Delivery Pin</span>
               </span>
-              <div class="flex items-center gap-2">
+              <div class="flex flex-wrap items-center gap-1.5">
                 <button id="getGpsBtn" type="button" class="text-[11px] font-bold bg-blue-600 hover:bg-blue-700 text-white px-2.5 py-1.5 rounded-lg transition-all">
                   Use My Location
                 </button>
-                <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-blue-700 hover:underline">
+                <a id="openMapsGuideLink" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold bg-white border border-blue-200 text-blue-700 hover:bg-blue-50 px-2.5 py-1.5 rounded-lg transition-all">
                   Open Maps
                 </a>
               </div>
             </div>
             <input id="mapsLinkInput" type="url" placeholder="Paste Google Maps pin link (or tap Use My Location)" class="w-full px-3 py-2 text-xs rounded-xl bg-white border border-blue-200 focus:outline-none focus:ring-2 focus:ring-blue-400/40" />
-            <div id="mapsLinkStatus" class="text-[11px] text-blue-800/80 hidden"></div>
+            <p id="mapsHelperText" class="text-[11px] text-blue-900/75 leading-snug">
+              Tip: Tap <strong>Use My Location</strong> for instant GPS, or open Google Maps, long-press your gate/shop, tap <strong>Share → Copy link</strong>, and paste above.
+            </p>
+            <div id="mapsPinActions" class="hidden flex flex-wrap items-center gap-2 pt-0.5">
+              <a id="previewPinLink" href="#" target="_blank" rel="noopener noreferrer" class="text-[11px] font-bold text-blue-700 bg-white border border-blue-300 hover:bg-blue-50 px-2.5 py-1 rounded-lg">
+                Preview Pin on Map ↗
+              </a>
+              <button id="copyPinBtn" type="button" class="text-[11px] font-semibold text-blue-800 hover:underline">
+                Copy Pin
+              </button>
+              <button id="clearPinBtn" type="button" class="text-[11px] font-semibold text-brand-red hover:underline">
+                Clear Pin
+              </button>
+            </div>
+            <div id="mapsLinkStatus" class="text-[11px] font-medium text-blue-900 hidden"></div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
-              <label for="deliveryTime" class="block text-xs font-semibold text-stone-700 mb-1">Delivery Time</label>
+              <label id="lblDeliveryTime" for="deliveryTime" class="block text-xs font-semibold text-stone-700 mb-1">Delivery Time</label>
               <select id="deliveryTime" class="w-full px-3 py-2 text-sm rounded-xl border border-stone-300 bg-white focus:outline-none focus:ring-2 focus:ring-brand-red/30 focus:border-brand-red">
                 <option value="ASAP">ASAP (Next available)</option>
                 <option value="Morning (8 AM - 12 PM)">Morning (8 AM - 12 PM)</option>
@@ -316,7 +340,7 @@
               </select>
             </div>
             <div>
-              <label for="paymentPref" class="block text-xs font-semibold text-stone-700 mb-1">Preferred Payment</label>
+              <label id="lblPaymentPref" for="paymentPref" class="block text-xs font-semibold text-stone-700 mb-1">Preferred Payment</label>
               <select id="paymentPref" class="w-full px-3 py-2 text-sm rounded-xl border border-stone-300 bg-white focus:outline-none focus:ring-2 focus:ring-brand-red/30 focus:border-brand-red">
                 <option value="M-Pesa">M-Pesa</option>
                 <option value="Cash on Delivery">Cash on Delivery</option>
@@ -326,7 +350,7 @@
           </div>
 
           <div>
-            <label for="orderNotes" class="block text-xs font-semibold text-stone-700 mb-1">Size / Cut Notes</label>
+            <label id="lblNotes" for="orderNotes" class="block text-xs font-semibold text-stone-700 mb-1">Size / Cut Notes</label>
             <input id="orderNotes" type="text" placeholder="e.g. 1.5 kg birds, cut in 4 pieces" class="w-full px-3 py-2 text-sm rounded-xl border border-stone-300 focus:outline-none focus:ring-2 focus:ring-brand-red/30 focus:border-brand-red" />
           </div>
         </div>
@@ -334,7 +358,7 @@
         <!-- WhatsApp Message Preview -->
         <div>
           <div class="flex items-center justify-between mb-1">
-            <span class="text-xs font-semibold text-stone-600">WhatsApp message preview</span>
+            <span id="lblWaPreview" class="text-xs font-semibold text-stone-600">WhatsApp message preview</span>
             <button id="clearCartBtn" type="button" class="text-xs font-semibold text-brand-red hover:underline hidden">Clear order</button>
           </div>
           <pre id="waPreview" class="bg-emerald-50/70 border border-emerald-200 rounded-xl p-3 text-xs text-stone-800 whitespace-pre-wrap font-sans leading-relaxed max-h-40 overflow-y-auto"></pre>
@@ -347,7 +371,7 @@
         </button>
         <a id="sendWaBtn" href="https://wa.me/254180366788" target="_blank" rel="noopener noreferrer" class="flex-1 bg-brand-wa hover:bg-brand-waDark text-white font-bold text-sm py-3 px-4 rounded-xl shadow-md flex items-center justify-center gap-2 transition-all">
           <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-          Send Order on WhatsApp
+          <span id="sendWaLabel">Send Order on WhatsApp</span>
         </a>
       </div>
     </div>
@@ -363,7 +387,7 @@
         </button>
       </div>
       <form id="adminPinForm" class="p-5 space-y-3">
-        <p class="text-xs text-stone-600">Enter the Owner PIN to update daily KES prices, add products, or manage stock.</p>
+        <p class="text-xs text-stone-600">Enter the Owner PIN to update daily KES prices, contact numbers, add products, or manage stock.</p>
         <input id="adminPinInput" type="password" inputmode="numeric" maxlength="10" placeholder="Enter PIN" class="w-full px-3 py-2.5 text-center text-lg tracking-widest font-extrabold rounded-xl border border-stone-300 focus:outline-none focus:ring-2 focus:ring-brand-red/30 focus:border-brand-red" />
         <p id="pinErrorMsg" class="text-xs text-brand-red font-semibold hidden text-center">Incorrect PIN. Please try again.</p>
         <button type="submit" class="w-full bg-brand-red hover:bg-brand-dark text-white font-bold text-sm py-2.5 rounded-xl transition-all">
@@ -379,7 +403,7 @@
       <div class="px-5 py-4 bg-brand-ink text-white flex items-center justify-between">
         <div>
           <h3 id="adminPanelTitle" class="font-extrabold text-base sm:text-lg">Owner Admin Dashboard</h3>
-          <p class="text-[11px] text-white/75">Changes save locally on this device (use Export/Import to sync devices)</p>
+          <p class="text-[11px] text-white/75">Changes save on this device (use Cloud Sync or Export/Import to sync devices)</p>
         </div>
         <button id="closeAdminPanelBtn" type="button" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center" aria-label="Close admin panel">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
@@ -395,7 +419,7 @@
           Add / Manage Products
         </button>
         <button type="button" data-admin-tab="settings" class="admin-tab-btn px-3.5 py-2 text-xs sm:text-sm font-bold border-b-2 border-transparent text-stone-500 hover:text-stone-800 whitespace-nowrap">
-          Settings &amp; Backup
+          Settings &amp; Contacts
         </button>
       </div>
 
@@ -477,10 +501,25 @@
           </div>
         </div>
 
-        <!-- Tab 3: Settings & Backup -->
+        <!-- Tab 3: Settings, Contacts & Backup -->
         <div id="adminTabSettings" class="hidden space-y-5">
           <form id="adminSettingsForm" class="space-y-3 bg-stone-50 border border-stone-200 rounded-2xl p-4">
-            <h4 class="font-bold text-sm text-brand-ink">Store Settings</h4>
+            <h4 class="font-bold text-sm text-brand-ink">Store Contact Numbers &amp; Settings</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="settingCallPhone" class="block text-xs font-semibold text-stone-700 mb-1">Call Phone Number</label>
+                <input id="settingCallPhone" type="tel" placeholder="+254 758 728827" class="w-full px-3 py-2 text-sm rounded-xl bg-white border border-stone-300" />
+              </div>
+              <div>
+                <label for="settingWhatsappPhone" class="block text-xs font-semibold text-stone-700 mb-1">WhatsApp Order Number</label>
+                <input id="settingWhatsappPhone" type="tel" placeholder="+254 180 366788" class="w-full px-3 py-2 text-sm rounded-xl bg-white border border-stone-300" />
+              </div>
+            </div>
+            <div>
+              <label for="settingStoreMapsUrl" class="block text-xs font-semibold text-stone-700 mb-1">Store Google Maps Location Link (optional)</label>
+              <input id="settingStoreMapsUrl" type="url" placeholder="https://maps.google.com/..." class="w-full px-3 py-2 text-xs rounded-xl bg-white border border-stone-300" />
+              <p class="text-[11px] text-stone-500 mt-0.5">If set, a "Get Directions to Store" button appears in the Direct Line card.</p>
+            </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
                 <label for="settingFreeKg" class="block text-xs font-semibold text-stone-700 mb-1">FREE Delivery Starts At (kg)</label>
@@ -492,7 +531,7 @@
               </div>
             </div>
             <button type="submit" class="bg-brand-ink hover:bg-stone-800 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl">
-              Save Settings
+              Save Contacts &amp; Settings
             </button>
           </form>
 
@@ -501,7 +540,7 @@
               <h4 class="font-bold text-sm text-emerald-950">Cloud Sync: Firebase &amp; Google Sheets</h4>
               <span id="cloudStatusBadge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-stone-200 text-stone-700">Offline (Local)</span>
             </div>
-            <p class="text-xs text-stone-600">Connect a Firebase Realtime Database URL to sync prices &amp; products live across all phones, and a Google Sheets Apps Script URL to auto-log every WhatsApp order.</p>
+            <p class="text-xs text-stone-600">Connect a Firebase Realtime Database URL to sync prices, contacts &amp; products live across all phones, and a Google Sheets Apps Script URL to auto-log every WhatsApp order.</p>
             <div class="space-y-2.5">
               <div>
                 <label for="settingFirebaseUrl" class="block text-xs font-semibold text-stone-700 mb-1">Firebase Realtime DB URL (optional)</label>
@@ -530,7 +569,7 @@
 
           <div class="bg-stone-50 border border-stone-200 rounded-2xl p-4 space-y-3">
             <h4 class="font-bold text-sm text-brand-ink">Backup &amp; Sync Store Data</h4>
-            <p class="text-xs text-stone-600">Export your daily prices and custom products as a JSON file to back up or load on another phone.</p>
+            <p class="text-xs text-stone-600">Export your daily prices, contacts, and custom products as a JSON file to back up or load on another phone.</p>
             <div class="flex flex-wrap gap-2">
               <button id="exportConfigBtn" type="button" class="px-3.5 py-2 rounded-xl bg-white border border-stone-300 text-xs font-bold text-stone-800 hover:bg-stone-100">
                 Export JSON Backup
@@ -553,9 +592,11 @@
   <div id="toast" class="fixed top-4 left-1/2 -translate-x-1/2 z-[60] hidden bg-brand-ink text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-full shadow-lg text-center max-w-[92vw]"></div>
 
   <script>
-    const WHATSAPP_NUMBER = '254180366788';
-    const STORAGE_KEY_STORE = 'nairobi_kuku_hub_store_v3';
+    const DEFAULT_CALL_PHONE = '+254 758 728827';
+    const DEFAULT_WA_PHONE = '+254 180 366788';
+    const STORAGE_KEY_STORE = 'nairobi_kuku_hub_store_v4';
     const STORAGE_KEY_CUSTOMER = 'nairobi_kuku_hub_customer_v1';
+    const STORAGE_KEY_LANG = 'nairobi_kuku_hub_lang_v1';
     const DEFAULT_ADMIN_PIN = '2026';
 
     const FALLBACK_SVG_PLACEHOLDER = 'data:image/svg+xml;utf8,' + encodeURIComponent(
@@ -610,13 +651,239 @@
       }
     ];
 
-    const CATEGORY_LABELS = {
-      all: 'All Cuts',
-      whole: 'Whole Chicken',
-      cuts: 'Bone-In Cuts',
-      boneless: 'Boneless',
-      special: 'Special / Offals'
+    const PRODUCT_SW = {
+      'whole-chicken': {
+        name: 'Kuku Mzima',
+        subtitle: 'Kuku mzima aliyetayarishwa — saizi zote zinapatikana',
+        tag: 'Saizi Zote'
+      },
+      'chicken-breast': {
+        name: 'Kidari cha Kuku',
+        subtitle: 'Vidari vibichi na vizito kwa jikoni na kuchoma',
+        tag: 'Kipande Kibichi'
+      },
+      'chicken-drumstick': {
+        name: 'Paja la Kuku (Drumstick)',
+        subtitle: 'Mapaja yenye nyama nyingi — bora kwa kukaanga na mchuzi',
+        tag: 'Inapendwa'
+      },
+      'chicken-wings': {
+        name: 'Mabawa ya Kuku',
+        subtitle: 'Mabawa mabichi yaliyochaguliwa kwa hoteli na takeaway',
+        tag: 'Kipande Kibichi'
+      },
+      'boneless-breast': {
+        name: 'Kidari Bila Mifupa',
+        subtitle: 'Nyama ya kidari bila mifupa — hakuna upotevu',
+        tag: 'Bila Mifupa'
+      }
     };
+
+    const I18N = {
+      en: {
+        topPromise: (kg) => `FREE delivery on bulk orders from <strong>${kg} kg</strong> &bull; Nairobi`,
+        share: 'Share',
+        heroBadge: 'Premium Quality',
+        heroSubtitle: 'Whole chicken & fresh cuts stocked in all sizes to fit your exact kitchen or bulk business needs.',
+        callNow: 'Call Now',
+        orderWa: 'Order on WhatsApp',
+        freeTitle: (kg) => `FREE delivery on bulk orders from ${kg} kg`,
+        freeUnlockedTitle: 'FREE bulk delivery unlocked!',
+        freeSubEmpty: 'Select your cuts below to build your WhatsApp order (Currency: KES).',
+        freeSubMore: (rem) => `Add ${rem} kg more to unlock FREE bulk delivery.`,
+        freeSubUnlocked: (kg) => `Your order (${kg} kg) qualifies for FREE delivery in Nairobi.`,
+        kgSelected: (kg) => `${kg} kg selected`,
+        searchPlaceholder: 'Search chicken cuts...',
+        noMatch: 'No cuts match your search.',
+        showAll: 'Show all cuts',
+        infoTitle1: 'All Sizes Stocked',
+        infoDesc1: 'We stock all chicken sizes to fit your exact restaurant, shop, or household needs.',
+        infoTitle2: 'Bulk Delivery',
+        infoDesc2: (kg) => `Enjoy <strong>FREE delivery</strong> across Nairobi on all bulk orders starting from <strong>${kg} kg</strong>.`,
+        infoTitle3: 'Direct Line',
+        callLabel: 'Call',
+        storeDirections: 'Get Directions to Store',
+        footerCopy: '© Nairobi Kuku Hub • Fresh Poultry Delivery in Nairobi',
+        ownerAdmin: 'Owner Admin',
+        emptyCart: 'Your order is empty',
+        emptyCartSub: 'Tap + on any cut to add kg',
+        reviewOrder: 'Review Order',
+        priceQuote: 'Price on WhatsApp (KES)',
+        outOfStock: 'Out of Stock',
+        unavailable: 'Currently unavailable — check back soon',
+        estPrefix: 'Est',
+        drawerTitle: 'Your WhatsApp Order',
+        drawerFreeEmpty: (kg) => `Add ${kg} kg total to unlock FREE bulk delivery.`,
+        drawerFreeMore: (rem) => `Add ${rem} kg more to unlock FREE bulk delivery.`,
+        drawerFreeUnlocked: (kg, th) => `FREE delivery unlocked! (${kg} kg — qualifies from ${th} kg).`,
+        drawerEmptyItems: "No cuts added yet. You can still send a quick inquiry for today's KES price list on WhatsApp.",
+        totalWeight: 'Total Weight',
+        delivery: 'Delivery',
+        confirmWa: 'Confirm on WhatsApp',
+        freeQual: (kg) => `FREE (From ${kg} kg)`,
+        estTotal: 'Estimated Total (KES)',
+        quoteWa: 'Quote on WhatsApp',
+        lblName: 'Your Name / Business',
+        lblAddr: 'Delivery Address',
+        lblPhone: 'Phone Number',
+        lblBackup: 'Backup Phone Number',
+        lblMaps: 'Google Maps Delivery Pin',
+        useLocation: 'Use My Location',
+        locating: 'Locating...',
+        openMaps: 'Open Maps',
+        mapsPlaceholder: 'Paste Google Maps pin link (or tap Use My Location)',
+        mapsHelper: 'Tip: Tap <strong>Use My Location</strong> for instant GPS, or open Google Maps, long-press your gate/shop, tap <strong>Share → Copy link</strong>, and paste above.',
+        previewPin: 'Preview Pin on Map ↗',
+        copyPin: 'Copy Pin',
+        clearPin: 'Clear Pin',
+        lblTime: 'Delivery Time',
+        lblPayment: 'Preferred Payment',
+        lblNotes: 'Size / Cut Notes',
+        lblPreview: 'WhatsApp message preview',
+        clearOrder: 'Clear order',
+        copyText: 'Copy Text',
+        sendWa: 'Send Order on WhatsApp',
+        cat: { all: 'All Cuts', whole: 'Whole Chicken', cuts: 'Bone-In Cuts', boneless: 'Boneless', special: 'Special / Offals' },
+        times: [
+          ['ASAP', 'ASAP (Next available)'],
+          ['Morning (8 AM - 12 PM)', 'Morning (8 AM - 12 PM)'],
+          ['Afternoon (12 PM - 4 PM)', 'Afternoon (12 PM - 4 PM)'],
+          ['Evening (4 PM - 7 PM)', 'Evening (4 PM - 7 PM)']
+        ],
+        payments: [
+          ['M-Pesa', 'M-Pesa'],
+          ['Cash on Delivery', 'Cash on Delivery'],
+          ['Confirm on WhatsApp', 'Confirm on WhatsApp']
+        ],
+        waGreeting: 'Hello Nairobi Kuku Hub! I would like to place an order / confirm prices (KES):',
+        waNoItems: "• [No items selected yet — please share today's price list in KES]",
+        waConfirmRate: 'Please confirm KES/kg rate',
+        waTotalWeight: 'Total Weight',
+        waDelivery: 'Delivery',
+        waFreeDel: (kg) => `FREE bulk delivery (from ${kg} kg)`,
+        waConfirmDel: 'Please confirm delivery fee',
+        waEstTotal: 'Estimated Total',
+        waName: 'Name / Business',
+        waAddr: 'Delivery Address',
+        waMaps: 'Google Maps Pin',
+        waPhone: 'Phone Number',
+        waBackup: 'Backup Phone',
+        waTime: 'Delivery Time',
+        waPay: 'Payment',
+        waNotes: 'Size / Cut Notes',
+        waEnterAddr: '[Please enter address]',
+        waEnterPhone: '[Please enter phone number]',
+        missingToast: (arr) => `Please add your ${arr.join(' and ')} before sending.`
+      },
+      sw: {
+        topPromise: (kg) => `Usafirishaji BURE kwa oda kuanzia <strong>kg ${kg}</strong> &bull; Nairobi`,
+        share: 'Shiriki',
+        heroBadge: 'Ubora wa Juu',
+        heroSubtitle: 'Kuku mzima na vipande vibichi vya saizi zote kwa ajili ya jikoni, hoteli, au biashara yako.',
+        callNow: 'Piga Simu',
+        orderWa: 'Agiza WhatsApp',
+        freeTitle: (kg) => `Usafirishaji BURE kwa oda kuanzia kg ${kg}`,
+        freeUnlockedTitle: 'Umepata usafirishaji BURE!',
+        freeSubEmpty: 'Chagua vipande vyako hapa chini kuandaa oda ya WhatsApp (Sarafu: KES).',
+        freeSubMore: (rem) => `Ongeza kg ${rem} zaidi kupata usafirishaji BURE.`,
+        freeSubUnlocked: (kg) => `Oda yako (kg ${kg}) inapata usafirishaji BURE ndani ya Nairobi.`,
+        kgSelected: (kg) => `kg ${kg} zimechaguliwa`,
+        searchPlaceholder: 'Tafuta vipande vya kuku...',
+        noMatch: 'Hakuna vipande vinavyolingana na utafutaji wako.',
+        showAll: 'Onyesha vipande vyote',
+        infoTitle1: 'Saizi Zote Zipo',
+        infoDesc1: 'Tuna saizi zote za kuku kulingana na mahitaji ya mgahawa, duka, au nyumbani kwako.',
+        infoTitle2: 'Usafirishaji wa Jumla',
+        infoDesc2: (kg) => `Furahia <strong>usafirishaji BURE</strong> Nairobi nzima kwa oda kuanzia <strong>kg ${kg}</strong>.`,
+        infoTitle3: 'Mawasiliano ya Moja kwa Moja',
+        callLabel: 'Simu',
+        storeDirections: 'Pata Mwelekeo wa Duka',
+        footerCopy: '© Nairobi Kuku Hub • Kuku Wabichi na Vipande Nairobi',
+        ownerAdmin: 'Msimamizi (Admin)',
+        emptyCart: 'Oda yako haina kitu',
+        emptyCartSub: 'Bonyeza + kwenye kipande kuongeza kg',
+        reviewOrder: 'Tazama Oda',
+        priceQuote: 'Bei kupitia WhatsApp (KES)',
+        outOfStock: 'Haipo kwa sasa',
+        unavailable: 'Haipatikani kwa sasa — rudi baadaye',
+        estPrefix: 'Kadirio',
+        drawerTitle: 'Oda Yako ya WhatsApp',
+        drawerFreeEmpty: (kg) => `Ongeza jumla ya kg ${kg} kupata usafirishaji BURE.`,
+        drawerFreeMore: (rem) => `Ongeza kg ${rem} zaidi kupata usafirishaji BURE.`,
+        drawerFreeUnlocked: (kg, th) => `Usafirishaji BURE umefunguliwa! (kg ${kg} — kuanzia kg ${th}).`,
+        drawerEmptyItems: 'Bado hujaongeza vipande. Unaweza kutuma ujumbe kuulizia bei za leo (KES) WhatsApp.',
+        totalWeight: 'Uzito wa Jumla',
+        delivery: 'Usafirishaji',
+        confirmWa: 'Thibitisha WhatsApp',
+        freeQual: (kg) => `BURE (Kuanzia kg ${kg})`,
+        estTotal: 'Jumla ya Kadirio (KES)',
+        quoteWa: 'Pata Bei WhatsApp',
+        lblName: 'Jina Lako / Biashara',
+        lblAddr: 'Anwani ya Kuletewa',
+        lblPhone: 'Namba ya Simu',
+        lblBackup: 'Namba ya Ziada (Backup)',
+        lblMaps: 'Eneo la Google Maps (Pin)',
+        useLocation: 'Tumia Mahali Nilipo',
+        locating: 'Inatafuta...',
+        openMaps: 'Fungua Maps',
+        mapsPlaceholder: 'Bandika kiungo cha Google Maps (au bonyeza Tumia Mahali Nilipo)',
+        mapsHelper: 'Kidokezo: Bonyeza <strong>Tumia Mahali Nilipo</strong> kwa GPS ya haraka, au fungua Google Maps, bonyeza kwa muda mrefu mlango/duka lako, chagua <strong>Share → Copy link</strong>, kisha bandika hapa.',
+        previewPin: 'Angalia Pin kwenye Ramani ↗',
+        copyPin: 'Nakili Pin',
+        clearPin: 'Futa Pin',
+        lblTime: 'Muda wa Kuletewa',
+        lblPayment: 'Njia ya Malipo',
+        lblNotes: 'Maelezo ya Saizi / Kukata',
+        lblPreview: 'Ujumbe wa WhatsApp utakaotumwa',
+        clearOrder: 'Futa oda',
+        copyText: 'Nakili Ujumbe',
+        sendWa: 'Tuma Oda WhatsApp',
+        cat: { all: 'Zote', whole: 'Kuku Mzima', cuts: 'Vipande vya Mifupa', boneless: 'Bila Mifupa', special: 'Maalum / Maini' },
+        times: [
+          ['ASAP', 'Haraka iwezekanavyo (ASAP)'],
+          ['Morning (8 AM - 12 PM)', 'Asubuhi (2:00 - 6:00)'],
+          ['Afternoon (12 PM - 4 PM)', 'Mchana (6:00 - 10:00)'],
+          ['Evening (4 PM - 7 PM)', 'Jioni (10:00 - 1:00)']
+        ],
+        payments: [
+          ['M-Pesa', 'M-Pesa'],
+          ['Cash on Delivery', 'Pesa taslimu ukipokea'],
+          ['Confirm on WhatsApp', 'Thibitisha kupitia WhatsApp']
+        ],
+        waGreeting: 'Habari Nairobi Kuku Hub! Ningependa kuweka oda / kuthibitisha bei (KES):',
+        waNoItems: '• [Hakuna bidhaa zilizochaguliwa — naomba orodha ya bei za leo (KES)]',
+        waConfirmRate: 'Tafadhali thibitisha bei ya KES/kg',
+        waTotalWeight: 'Uzito wa Jumla',
+        waDelivery: 'Usafirishaji',
+        waFreeDel: (kg) => `Usafirishaji BURE (kuanzia kg ${kg})`,
+        waConfirmDel: 'Tafadhali thibitisha gharama ya usafirishaji',
+        waEstTotal: 'Jumla ya Kadirio',
+        waName: 'Jina / Biashara',
+        waAddr: 'Anwani',
+        waMaps: 'Pin ya Google Maps',
+        waPhone: 'Namba ya Simu',
+        waBackup: 'Namba ya Ziada',
+        waTime: 'Muda wa Kuletewa',
+        waPay: 'Malipo',
+        waNotes: 'Maelezo ya Saizi / Kukata',
+        waEnterAddr: '[Tafadhali weka anwani]',
+        waEnterPhone: '[Tafadhali weka namba ya simu]',
+        missingToast: (arr) => `Tafadhali weka ${arr.join(' na ')} kabla ya kutuma.`
+      }
+    };
+
+    function sanitizeWaDigits(phone) {
+      return String(phone || '').replace(/\D/g, '');
+    }
+
+    function loadLang() {
+      try {
+        const l = localStorage.getItem(STORAGE_KEY_LANG);
+        return l === 'sw' ? 'sw' : 'en';
+      } catch (e) {
+        return 'en';
+      }
+    }
 
     function loadStore() {
       try {
@@ -629,6 +896,9 @@
               prices: parsed.prices && typeof parsed.prices === 'object' ? parsed.prices : {},
               freeDeliveryKg: Number(parsed.freeDeliveryKg) > 0 ? Number(parsed.freeDeliveryKg) : 20,
               adminPin: parsed.adminPin ? String(parsed.adminPin) : DEFAULT_ADMIN_PIN,
+              callPhone: parsed.callPhone ? String(parsed.callPhone) : DEFAULT_CALL_PHONE,
+              whatsappPhone: parsed.whatsappPhone ? String(parsed.whatsappPhone) : DEFAULT_WA_PHONE,
+              storeMapsUrl: parsed.storeMapsUrl ? String(parsed.storeMapsUrl) : '',
               firebaseUrl: parsed.firebaseUrl ? String(parsed.firebaseUrl) : '',
               sheetsUrl: parsed.sheetsUrl ? String(parsed.sheetsUrl) : ''
             };
@@ -642,6 +912,9 @@
         prices: {},
         freeDeliveryKg: 20,
         adminPin: DEFAULT_ADMIN_PIN,
+        callPhone: DEFAULT_CALL_PHONE,
+        whatsappPhone: DEFAULT_WA_PHONE,
+        storeMapsUrl: '',
         firebaseUrl: '',
         sheetsUrl: ''
       };
@@ -654,6 +927,9 @@
           prices: state.prices,
           freeDeliveryKg: state.freeDeliveryKg,
           adminPin: state.adminPin,
+          callPhone: state.callPhone,
+          whatsappPhone: state.whatsappPhone,
+          storeMapsUrl: state.storeMapsUrl,
           firebaseUrl: state.firebaseUrl,
           sheetsUrl: state.sheetsUrl
         }));
@@ -682,13 +958,12 @@
           deliveryTime: document.getElementById('deliveryTime').value,
           paymentPref: document.getElementById('paymentPref').value
         }));
-      } catch (e) {
-        // Ignore storage errors
-      }
+      } catch (e) {}
     }
 
     const initialStore = loadStore();
     const state = {
+      lang: loadLang(),
       activeCategory: 'all',
       searchQuery: '',
       cart: {},
@@ -696,10 +971,149 @@
       prices: initialStore.prices,
       freeDeliveryKg: initialStore.freeDeliveryKg,
       adminPin: initialStore.adminPin,
+      callPhone: initialStore.callPhone,
+      whatsappPhone: initialStore.whatsappPhone,
+      storeMapsUrl: initialStore.storeMapsUrl,
       firebaseUrl: initialStore.firebaseUrl || '',
       sheetsUrl: initialStore.sheetsUrl || '',
       pendingImageDataUrl: ''
     };
+
+    function t() {
+      return I18N[state.lang] || I18N.en;
+    }
+
+    function getProductText(p) {
+      if (state.lang === 'sw' && PRODUCT_SW[p.id]) {
+        return {
+          name: PRODUCT_SW[p.id].name,
+          subtitle: PRODUCT_SW[p.id].subtitle,
+          tag: PRODUCT_SW[p.id].tag
+        };
+      }
+      return {
+        name: p.name,
+        subtitle: p.subtitle || '',
+        tag: p.tag || 'Fresh Cut'
+      };
+    }
+
+    function formatKES(amount) {
+      return 'KES ' + Math.round(amount).toLocaleString('en-KE');
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => el.classList.add('hidden'), 2800);
+    }
+
+    function syncContactLinks() {
+      const callClean = state.callPhone.trim() || DEFAULT_CALL_PHONE;
+      const callHref = 'tel:' + callClean.replace(/[^\d+]/g, '');
+      const waClean = state.whatsappPhone.trim() || DEFAULT_WA_PHONE;
+      const waDigits = sanitizeWaDigits(waClean) || sanitizeWaDigits(DEFAULT_WA_PHONE);
+
+      document.getElementById('topBarCallLink').href = callHref;
+      document.getElementById('topBarCallLink').textContent = callClean;
+      document.getElementById('heroCallLink').href = callHref;
+      document.getElementById('footerCallLink').href = callHref;
+      document.getElementById('footerCallLink').textContent = callClean;
+      document.getElementById('footerWaLink').href = `https://wa.me/${waDigits}`;
+      document.getElementById('footerWaLink').textContent = waClean;
+      document.getElementById('drawerWaSubtitle').textContent = `Nairobi Kuku Hub • ${waClean}`;
+
+      const storeDirBtn = document.getElementById('storeDirectionsBtn');
+      if (state.storeMapsUrl && state.storeMapsUrl.startsWith('http')) {
+        storeDirBtn.href = state.storeMapsUrl;
+        storeDirBtn.classList.remove('hidden');
+      } else {
+        storeDirBtn.classList.add('hidden');
+      }
+    }
+
+    function applyLanguage() {
+      const tr = t();
+      document.documentElement.lang = state.lang;
+      document.getElementById('langEnBtn').className = state.lang === 'en'
+        ? 'px-2 py-0.5 rounded-full bg-brand-gold text-brand-ink transition-all'
+        : 'px-2 py-0.5 rounded-full text-white/85 hover:text-white transition-all';
+      document.getElementById('langSwBtn').className = state.lang === 'sw'
+        ? 'px-2 py-0.5 rounded-full bg-brand-gold text-brand-ink transition-all'
+        : 'px-2 py-0.5 rounded-full text-white/85 hover:text-white transition-all';
+
+      document.getElementById('shareBtnLabel').textContent = tr.share;
+      document.getElementById('heroBadge').textContent = tr.heroBadge;
+      document.getElementById('heroSubtitle').textContent = tr.heroSubtitle;
+      document.getElementById('heroCallLabel').textContent = tr.callNow;
+      document.getElementById('heroOrderLabel').textContent = tr.orderWa;
+      document.getElementById('searchInput').placeholder = tr.searchPlaceholder;
+      document.getElementById('emptySearchMsg').textContent = tr.noMatch;
+      document.getElementById('resetFilterBtn').textContent = tr.showAll;
+      document.getElementById('infoTitle1').textContent = tr.infoTitle1;
+      document.getElementById('infoDesc1').textContent = tr.infoDesc1;
+      document.getElementById('infoTitle2').textContent = tr.infoTitle2;
+      document.getElementById('infoTitle3').textContent = tr.infoTitle3;
+      document.getElementById('labelCall').textContent = tr.callLabel;
+      document.getElementById('storeDirectionsLabel').textContent = tr.storeDirections;
+      document.getElementById('footerCopyright').textContent = tr.footerCopy;
+      document.getElementById('ownerAdminLabel').textContent = tr.ownerAdmin;
+      document.getElementById('reviewOrderLabel').textContent = tr.reviewOrder;
+
+      document.getElementById('cartModalTitle').textContent = tr.drawerTitle;
+      document.getElementById('labelTotalWeight').textContent = tr.totalWeight;
+      document.getElementById('labelDelivery').textContent = tr.delivery;
+      document.getElementById('labelEstTotal').textContent = tr.estTotal;
+      document.getElementById('lblCustomerName').textContent = tr.lblName;
+      document.getElementById('lblDeliveryAddr').innerHTML = `${tr.lblAddr} <span class="text-brand-red">*</span>`;
+      document.getElementById('lblPhone').innerHTML = `${tr.lblPhone} <span class="text-brand-red">*</span>`;
+      document.getElementById('lblBackupPhone').textContent = tr.lblBackup;
+      document.getElementById('lblMapsBlock').textContent = tr.lblMaps;
+      document.getElementById('getGpsBtn').textContent = tr.useLocation;
+      document.getElementById('openMapsGuideLink').textContent = tr.openMaps;
+      document.getElementById('mapsLinkInput').placeholder = tr.mapsPlaceholder;
+      document.getElementById('mapsHelperText').innerHTML = tr.mapsHelper;
+      document.getElementById('previewPinLink').textContent = tr.previewPin;
+      document.getElementById('copyPinBtn').textContent = tr.copyPin;
+      document.getElementById('clearPinBtn').textContent = tr.clearPin;
+      document.getElementById('lblDeliveryTime').textContent = tr.lblTime;
+      document.getElementById('lblPaymentPref').textContent = tr.lblPayment;
+      document.getElementById('lblNotes').textContent = tr.lblNotes;
+      document.getElementById('lblWaPreview').textContent = tr.lblPreview;
+      document.getElementById('clearCartBtn').textContent = tr.clearOrder;
+      document.getElementById('copyOrderBtn').textContent = tr.copyText;
+      document.getElementById('sendWaLabel').textContent = tr.sendWa;
+
+      // Update select labels while preserving current value
+      const timeSel = document.getElementById('deliveryTime');
+      const curTime = timeSel.value;
+      timeSel.innerHTML = tr.times.map(([val, label]) => `<option value="${val}">${label}</option>`).join('');
+      if (tr.times.some(([v]) => v === curTime)) timeSel.value = curTime;
+
+      const paySel = document.getElementById('paymentPref');
+      const curPay = paySel.value;
+      paySel.innerHTML = tr.payments.map(([val, label]) => `<option value="${val}">${label}</option>`).join('');
+      if (tr.payments.some(([v]) => v === curPay)) paySel.value = curPay;
+
+      syncContactLinks();
+      renderProducts();
+      updateSummaryUI();
+      updateMapsPinActions();
+    }
+
+    function updateMapsPinActions() {
+      const val = document.getElementById('mapsLinkInput').value.trim();
+      const wrap = document.getElementById('mapsPinActions');
+      const preview = document.getElementById('previewPinLink');
+      if (val && val.startsWith('http')) {
+        preview.href = val;
+        wrap.classList.remove('hidden');
+      } else {
+        wrap.classList.add('hidden');
+      }
+    }
 
     function getFirebaseEndpoint(base) {
       const clean = (base || '').trim().replace(/\/+$/, '');
@@ -741,6 +1155,9 @@
             products: state.products,
             prices: state.prices,
             freeDeliveryKg: state.freeDeliveryKg,
+            callPhone: state.callPhone,
+            whatsappPhone: state.whatsappPhone,
+            storeMapsUrl: state.storeMapsUrl,
             updatedAt: new Date().toISOString()
           })
         });
@@ -765,7 +1182,11 @@
           state.products = data.products.map((p) => ({ ...p, inStock: p.inStock !== false }));
           state.prices = data.prices && typeof data.prices === 'object' ? data.prices : {};
           state.freeDeliveryKg = Number(data.freeDeliveryKg) > 0 ? Number(data.freeDeliveryKg) : 20;
+          if (data.callPhone) state.callPhone = String(data.callPhone);
+          if (data.whatsappPhone) state.whatsappPhone = String(data.whatsappPhone);
+          if (typeof data.storeMapsUrl === 'string') state.storeMapsUrl = data.storeMapsUrl;
           saveStore();
+          syncContactLinks();
           renderProducts();
           updateSummaryUI();
           if (document.getElementById('adminPanelModal') && !document.getElementById('adminPanelModal').classList.contains('hidden')) {
@@ -793,6 +1214,7 @@
       const payload = {
         timestamp: new Date().toISOString(),
         test: isTest,
+        lang: state.lang,
         name: isTest ? 'TEST ORDER' : document.getElementById('customerName').value.trim(),
         phone: isTest ? '+254700000000' : document.getElementById('customerPhone').value.trim(),
         backupPhone: isTest ? '' : document.getElementById('backupPhone').value.trim(),
@@ -817,18 +1239,6 @@
       } catch (e) {
         return false;
       }
-    }
-
-    function formatKES(amount) {
-      return 'KES ' + Math.round(amount).toLocaleString('en-KE');
-    }
-
-    function showToast(msg) {
-      const el = document.getElementById('toast');
-      el.textContent = msg;
-      el.classList.remove('hidden');
-      clearTimeout(showToast._timer);
-      showToast._timer = setTimeout(() => el.classList.add('hidden'), 2800);
     }
 
     function getCartTotals() {
@@ -857,19 +1267,19 @@
     }
 
     function renderCategoryTabs() {
+      const tr = t();
       const container = document.getElementById('categoryTabs');
       const usedCats = ['all'];
       state.products.forEach((p) => {
         if (p.category && !usedCats.includes(p.category)) usedCats.push(p.category);
       });
-
       if (!usedCats.includes(state.activeCategory)) state.activeCategory = 'all';
 
       container.innerHTML = usedCats.map((cat) => {
         const active = cat === state.activeCategory;
         const label = cat === 'all'
-          ? `${CATEGORY_LABELS.all} (${state.products.length})`
-          : (CATEGORY_LABELS[cat] || cat);
+          ? `${tr.cat.all} (${state.products.length})`
+          : (tr.cat[cat] || cat);
         const cls = active
           ? 'cat-btn active shrink-0 px-4 py-2 rounded-full text-sm font-semibold bg-brand-red text-white shadow-sm transition-all'
           : 'cat-btn shrink-0 px-4 py-2 rounded-full text-sm font-semibold bg-white text-stone-700 border border-stone-200 hover:border-brand-red/50 transition-all';
@@ -878,14 +1288,20 @@
     }
 
     function renderProducts() {
+      const tr = t();
       renderCategoryTabs();
       const grid = document.getElementById('productGrid');
       const empty = document.getElementById('emptySearchState');
       const q = state.searchQuery.trim().toLowerCase();
 
       const filtered = state.products.filter((p) => {
+        const loc = getProductText(p);
         const catOk = state.activeCategory === 'all' || p.category === state.activeCategory;
-        const searchOk = !q || p.name.toLowerCase().includes(q) || (p.subtitle || '').toLowerCase().includes(q);
+        const searchOk = !q
+          || p.name.toLowerCase().includes(q)
+          || loc.name.toLowerCase().includes(q)
+          || (p.subtitle || '').toLowerCase().includes(q)
+          || loc.subtitle.toLowerCase().includes(q);
         return catOk && searchOk;
       });
 
@@ -897,32 +1313,33 @@
 
       empty.classList.add('hidden');
       grid.innerHTML = filtered.map((p) => {
+        const loc = getProductText(p);
         const qty = Number(state.cart[p.id] || 0);
         const rate = Number(state.prices[p.id]);
         const hasRate = rate > 0;
         const inStock = p.inStock !== false;
         const priceLabel = hasRate
           ? `${formatKES(rate)} <span class="text-xs font-medium text-stone-500">/ kg</span>`
-          : 'Price on WhatsApp (KES)';
+          : tr.priceQuote;
         const lineEstimate = hasRate && qty > 0
-          ? `<div class="text-xs font-semibold text-brand-wa mt-0.5">Est: ${formatKES(qty * rate)}</div>`
+          ? `<div class="text-xs font-semibold text-brand-wa mt-0.5">${tr.estPrefix}: ${formatKES(qty * rate)}</div>`
           : '';
         const imgSrc = p.image || FALLBACK_SVG_PLACEHOLDER;
 
         return `
           <article class="bg-white rounded-2xl overflow-hidden card-shadow border ${qty > 0 ? 'border-brand-red/60 ring-1 ring-brand-red/20' : 'border-stone-100'} ${!inStock ? 'opacity-70' : ''} flex flex-col transition-all">
             <div class="relative aspect-[4/3] bg-stone-100 overflow-hidden">
-              <img src="${imgSrc}" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-300 ${inStock ? 'hover:scale-[1.03]' : 'grayscale'}" />
+              <img src="${imgSrc}" alt="${loc.name}" class="w-full h-full object-cover transition-transform duration-300 ${inStock ? 'hover:scale-[1.03]' : 'grayscale'}" />
               <span class="absolute top-3 left-3 ${inStock ? 'bg-brand-ink/85 text-white' : 'bg-red-700 text-white'} text-[11px] font-bold px-2.5 py-1 rounded-full">
-                ${inStock ? (p.tag || 'Fresh Cut') : 'Out of Stock'}
+                ${inStock ? loc.tag : tr.outOfStock}
               </span>
               ${qty > 0 ? `<span class="absolute top-3 right-3 bg-brand-gold text-brand-ink text-[11px] font-extrabold px-2.5 py-1 rounded-full shadow-sm">${qty} kg</span>` : ''}
             </div>
 
             <div class="p-4 flex-1 flex flex-col justify-between gap-3">
               <div>
-                <h3 class="font-extrabold text-lg text-brand-ink leading-snug">${p.name}</h3>
-                <p class="text-xs text-stone-600 mt-0.5 leading-relaxed">${p.subtitle || ''}</p>
+                <h3 class="font-extrabold text-lg text-brand-ink leading-snug">${loc.name}</h3>
+                <p class="text-xs text-stone-600 mt-0.5 leading-relaxed">${loc.subtitle}</p>
                 <div class="mt-2.5 text-sm font-bold ${hasRate ? 'text-brand-red' : 'text-stone-700'}">
                   ${priceLabel}
                 </div>
@@ -933,9 +1350,9 @@
                 ${inStock ? `
                 <div class="flex items-center justify-between gap-2">
                   <div class="inline-flex items-center rounded-xl border border-stone-200 bg-stone-50 p-1">
-                    <button type="button" data-action="dec" data-id="${p.id}" class="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-stone-700 hover:bg-white transition-all" aria-label="Decrease ${p.name} kg">−</button>
+                    <button type="button" data-action="dec" data-id="${p.id}" class="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-stone-700 hover:bg-white transition-all" aria-label="Decrease ${loc.name} kg">−</button>
                     <span class="w-14 text-center text-sm font-extrabold text-brand-ink">${qty} kg</span>
-                    <button type="button" data-action="inc" data-id="${p.id}" class="w-8 h-8 rounded-lg flex items-center justify-center font-bold bg-brand-red text-white hover:bg-brand-dark transition-all" aria-label="Increase ${p.name} kg">+</button>
+                    <button type="button" data-action="inc" data-id="${p.id}" class="w-8 h-8 rounded-lg flex items-center justify-center font-bold bg-brand-red text-white hover:bg-brand-dark transition-all" aria-label="Increase ${loc.name} kg">+</button>
                   </div>
                   <div class="flex items-center gap-1">
                     <button type="button" data-action="add5" data-id="${p.id}" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-amber-50 hover:bg-brand-gold/40 text-amber-900 border border-amber-200 transition-all">+5 kg</button>
@@ -944,7 +1361,7 @@
                 </div>
                 ` : `
                 <div class="text-center py-2 rounded-xl bg-stone-100 text-xs font-semibold text-stone-500">
-                  Currently unavailable — check back soon
+                  ${tr.unavailable}
                 </div>
                 `}
               </div>
@@ -955,13 +1372,14 @@
     }
 
     function updateSummaryUI() {
+      const tr = t();
       const { totalKg, itemTypes, pricedSubtotal, allSelectedPriced, anyPriced } = getCartTotals();
       const threshold = state.freeDeliveryKg;
       const freeUnlocked = totalKg >= threshold;
       const pct = Math.min(100, Math.round((totalKg / threshold) * 100));
 
-      document.getElementById('topBarPromise').innerHTML = `FREE delivery on bulk orders from <strong>${threshold} kg</strong> &bull; Nairobi`;
-      document.getElementById('footerDeliveryText').innerHTML = `Enjoy <strong>FREE delivery</strong> across Nairobi on all bulk orders starting from <strong>${threshold} kg</strong>.`;
+      document.getElementById('topBarPromise').innerHTML = tr.topPromise(threshold);
+      document.getElementById('footerDeliveryText').innerHTML = tr.infoDesc2(threshold);
 
       const progressBar = document.getElementById('deliveryProgressBar');
       const statusTitle = document.getElementById('deliveryStatusTitle');
@@ -971,29 +1389,25 @@
       const drawerPill = document.getElementById('drawerDeliveryPill');
 
       progressBar.style.width = `${freeUnlocked ? 100 : pct}%`;
-      kgBadge.textContent = `${totalKg} kg selected`;
+      kgBadge.textContent = tr.kgSelected(totalKg);
 
       if (freeUnlocked) {
         progressBar.className = 'h-full bg-brand-wa transition-all duration-300 rounded-full';
         badgeIcon.className = 'w-9 h-9 rounded-xl bg-emerald-100 text-brand-wa flex items-center justify-center shrink-0';
-        statusTitle.textContent = 'FREE bulk delivery unlocked!';
-        statusSub.textContent = `Your order (${totalKg} kg) qualifies for FREE delivery in Nairobi.`;
+        statusTitle.textContent = tr.freeUnlockedTitle;
+        statusSub.textContent = tr.freeSubUnlocked(totalKg);
         kgBadge.className = 'inline-block text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800';
         drawerPill.className = 'rounded-xl px-3.5 py-2.5 text-xs font-semibold bg-emerald-50 border border-emerald-200 text-emerald-900';
-        drawerPill.textContent = `FREE delivery unlocked! (${totalKg} kg — qualifies from ${threshold} kg).`;
+        drawerPill.textContent = tr.drawerFreeUnlocked(totalKg, threshold);
       } else {
         const remaining = threshold - totalKg;
         progressBar.className = 'h-full bg-brand-gold transition-all duration-300 rounded-full';
         badgeIcon.className = 'w-9 h-9 rounded-xl bg-brand-gold/25 text-brand-ink flex items-center justify-center shrink-0';
-        statusTitle.textContent = `FREE delivery on bulk orders from ${threshold} kg`;
-        statusSub.textContent = totalKg === 0
-          ? 'Add chicken cuts below to build your WhatsApp order (Currency: KES).'
-          : `Add ${remaining} kg more to unlock FREE bulk delivery.`;
+        statusTitle.textContent = tr.freeTitle(threshold);
+        statusSub.textContent = totalKg === 0 ? tr.freeSubEmpty : tr.freeSubMore(remaining);
         kgBadge.className = 'inline-block text-xs font-bold px-3 py-1 rounded-full bg-stone-100 text-stone-700';
         drawerPill.className = 'rounded-xl px-3.5 py-2.5 text-xs font-semibold bg-amber-50 border border-amber-200 text-amber-900';
-        drawerPill.textContent = totalKg === 0
-          ? `Add ${threshold} kg total to unlock FREE bulk delivery.`
-          : `Add ${remaining} kg more to unlock FREE bulk delivery.`;
+        drawerPill.textContent = totalKg === 0 ? tr.drawerFreeEmpty(threshold) : tr.drawerFreeMore(remaining);
       }
 
       document.getElementById('cartCountPill').textContent = itemTypes;
@@ -1001,23 +1415,24 @@
       const subEl = document.getElementById('cartBarSub');
 
       if (totalKg === 0) {
-        summaryEl.textContent = 'Your order is empty';
-        subEl.textContent = 'Tap + on any cut to add kg';
+        summaryEl.textContent = tr.emptyCart;
+        subEl.textContent = tr.emptyCartSub;
       } else if (anyPriced && allSelectedPriced) {
         summaryEl.textContent = `${totalKg} kg • ${formatKES(pricedSubtotal)}`;
-        subEl.textContent = freeUnlocked ? 'FREE bulk delivery unlocked' : `${itemTypes} cut(s) ready for WhatsApp`;
+        subEl.textContent = freeUnlocked ? tr.freeUnlockedTitle : `${itemTypes} • ${tr.reviewOrder}`;
       } else if (anyPriced) {
-        summaryEl.textContent = `${totalKg} kg • Est. ${formatKES(pricedSubtotal)}+`;
-        subEl.textContent = 'Some cuts pending daily KES rate';
+        summaryEl.textContent = `${totalKg} kg • ${tr.estPrefix}. ${formatKES(pricedSubtotal)}+`;
+        subEl.textContent = tr.priceQuote;
       } else {
-        summaryEl.textContent = `${totalKg} kg • ${itemTypes} cut(s) selected`;
-        subEl.textContent = 'Tap to request quote & order on WhatsApp';
+        summaryEl.textContent = `${totalKg} kg • ${itemTypes}`;
+        subEl.textContent = tr.quoteWa;
       }
 
       renderDrawer();
     }
 
     function buildWhatsAppMessage() {
+      const tr = t();
       const { totalKg, pricedSubtotal, allSelectedPriced, anyPriced } = getCartTotals();
       const name = document.getElementById('customerName').value.trim();
       const area = document.getElementById('deliveryArea').value.trim();
@@ -1028,67 +1443,71 @@
       const payment = document.getElementById('paymentPref').value;
       const notes = document.getElementById('orderNotes').value.trim();
 
-      const lines = ['Hello Nairobi Kuku Hub! I would like to place an order / confirm prices (KES):', ''];
+      const lines = [tr.waGreeting, ''];
       let hasItems = false;
 
       state.products.forEach((p) => {
         const kg = Number(state.cart[p.id] || 0);
         if (kg > 0) {
           hasItems = true;
+          const loc = getProductText(p);
           const rate = Number(state.prices[p.id]);
           if (rate > 0) {
-            lines.push(`• ${p.name}: ${kg} kg (${formatKES(rate)}/kg = ${formatKES(kg * rate)})`);
+            lines.push(`• ${loc.name}: ${kg} kg (${formatKES(rate)}/kg = ${formatKES(kg * rate)})`);
           } else {
-            lines.push(`• ${p.name}: ${kg} kg (Please confirm KES/kg rate)`);
+            lines.push(`• ${loc.name}: ${kg} kg (${tr.waConfirmRate})`);
           }
         }
       });
 
       if (!hasItems) {
-        lines.push("• [No items selected yet — please share today's price list in KES]");
+        lines.push(tr.waNoItems);
       } else {
         lines.push('');
-        lines.push(`Total Weight: ${totalKg} kg`);
-        lines.push(`Delivery: ${totalKg >= state.freeDeliveryKg ? `FREE bulk delivery (from ${state.freeDeliveryKg} kg)` : 'Please confirm delivery fee'}`);
+        lines.push(`${tr.waTotalWeight}: ${totalKg} kg`);
+        lines.push(`${tr.waDelivery}: ${totalKg >= state.freeDeliveryKg ? tr.waFreeDel(state.freeDeliveryKg) : tr.waConfirmDel}`);
         if (anyPriced && allSelectedPriced) {
-          lines.push(`Estimated Total: ${formatKES(pricedSubtotal)}`);
+          lines.push(`${tr.waEstTotal}: ${formatKES(pricedSubtotal)}`);
         }
       }
 
       lines.push('');
-      if (name) lines.push(`Name / Business: ${name}`);
-      lines.push(`Delivery Address: ${area || '[Please enter address]'}`);
-      if (mapsLink) lines.push(`Google Maps Pin: ${mapsLink}`);
-      lines.push(`Phone Number: ${phone || '[Please enter phone number]'}`);
-      if (backupPhone) lines.push(`Backup Phone: ${backupPhone}`);
-      lines.push(`Delivery Time: ${deliveryTime}`);
-      lines.push(`Payment: ${payment}`);
-      if (notes) lines.push(`Size / Cut Notes: ${notes}`);
+      if (name) lines.push(`${tr.waName}: ${name}`);
+      lines.push(`${tr.waAddr}: ${area || tr.waEnterAddr}`);
+      if (mapsLink) lines.push(`${tr.waMaps}: ${mapsLink}`);
+      lines.push(`${tr.waPhone}: ${phone || tr.waEnterPhone}`);
+      if (backupPhone) lines.push(`${tr.waBackup}: ${backupPhone}`);
+      lines.push(`${tr.waTime}: ${deliveryTime}`);
+      lines.push(`${tr.waPay}: ${payment}`);
+      if (notes) lines.push(`${tr.waNotes}: ${notes}`);
 
       return lines.join('\n');
     }
 
     function renderDrawer() {
+      const tr = t();
       const list = document.getElementById('cartItemsList');
       const totalsBox = document.getElementById('cartTotalsBox');
       const clearBtn = document.getElementById('clearCartBtn');
       const { totalKg, pricedSubtotal, allSelectedPriced, anyPriced } = getCartTotals();
+      const waDigits = sanitizeWaDigits(state.whatsappPhone) || sanitizeWaDigits(DEFAULT_WA_PHONE);
 
       const selected = state.products.filter((p) => Number(state.cart[p.id] || 0) > 0);
 
       if (selected.length === 0) {
-        list.innerHTML = `<div class="text-center py-6 text-sm text-stone-500 bg-stone-50 rounded-2xl border border-dashed border-stone-200">No cuts added yet. You can still send a quick inquiry for today's KES price list on WhatsApp.</div>`;
+        list.innerHTML = `<div class="text-center py-6 text-sm text-stone-500 bg-stone-50 rounded-2xl border border-dashed border-stone-200">${tr.drawerEmptyItems}</div>`;
         totalsBox.classList.add('hidden');
         clearBtn.classList.add('hidden');
       } else {
         list.innerHTML = selected.map((p) => {
+          const loc = getProductText(p);
           const kg = Number(state.cart[p.id]);
           const rate = Number(state.prices[p.id]);
-          const priceNote = rate > 0 ? `${formatKES(rate)}/kg → ${formatKES(kg * rate)}` : 'Rate to confirm (KES)';
+          const priceNote = rate > 0 ? `${formatKES(rate)}/kg → ${formatKES(kg * rate)}` : tr.confirmWa;
           return `
             <div class="flex items-center justify-between gap-3 bg-stone-50 rounded-xl p-3 border border-stone-200/70">
               <div class="min-w-0">
-                <div class="font-bold text-sm text-brand-ink truncate">${p.name}</div>
+                <div class="font-bold text-sm text-brand-ink truncate">${loc.name}</div>
                 <div class="text-xs text-stone-500">${priceNote}</div>
               </div>
               <div class="inline-flex items-center gap-1 shrink-0">
@@ -1103,30 +1522,27 @@
         totalsBox.classList.remove('hidden');
         clearBtn.classList.remove('hidden');
         document.getElementById('drawerTotalKg').textContent = `${totalKg} kg`;
-        document.getElementById('drawerDeliveryCost').textContent = totalKg >= state.freeDeliveryKg ? `FREE (From ${state.freeDeliveryKg} kg)` : 'Confirm on WhatsApp';
+        document.getElementById('drawerDeliveryCost').textContent = totalKg >= state.freeDeliveryKg ? tr.freeQual(state.freeDeliveryKg) : tr.confirmWa;
         document.getElementById('drawerTotalKes').textContent = (anyPriced && allSelectedPriced)
           ? formatKES(pricedSubtotal)
-          : (anyPriced ? `${formatKES(pricedSubtotal)}+ (partial)` : 'Quote on WhatsApp');
+          : (anyPriced ? `${formatKES(pricedSubtotal)}+` : tr.quoteWa);
       }
 
       const message = buildWhatsAppMessage();
       document.getElementById('waPreview').textContent = message;
-      document.getElementById('sendWaBtn').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      document.getElementById('sendWaBtn').href = `https://wa.me/${waDigits}?text=${encodeURIComponent(message)}`;
     }
 
     function mutateQty(id, delta) {
       const prod = state.products.find((p) => p.id === id);
       if (prod && prod.inStock === false && delta > 0) {
-        showToast('This item is currently out of stock.');
+        showToast(t().outOfStock);
         return;
       }
       const current = Number(state.cart[id] || 0);
       const next = Math.max(0, current + delta);
-      if (next === 0) {
-        delete state.cart[id];
-      } else {
-        state.cart[id] = next;
-      }
+      if (next === 0) delete state.cart[id];
+      else state.cart[id] = next;
       renderProducts();
       updateSummaryUI();
     }
@@ -1139,11 +1555,11 @@
       if (action === 'dec') mutateQty(id, -1);
       if (action === 'add5') {
         mutateQty(id, 5);
-        showToast('Added 5 kg to order');
+        showToast(state.lang === 'sw' ? '+5 kg zimeongezwa' : 'Added 5 kg to order');
       }
       if (action === 'add10') {
         mutateQty(id, 10);
-        showToast('Added 10 kg to order');
+        showToast(state.lang === 'sw' ? '+10 kg zimeongezwa' : 'Added 10 kg to order');
       }
     }
 
@@ -1183,6 +1599,9 @@
       document.getElementById('adminPinModal').classList.add('hidden');
       renderAdminPricesTab();
       renderAdminProductsTab();
+      document.getElementById('settingCallPhone').value = state.callPhone || DEFAULT_CALL_PHONE;
+      document.getElementById('settingWhatsappPhone').value = state.whatsappPhone || DEFAULT_WA_PHONE;
+      document.getElementById('settingStoreMapsUrl').value = state.storeMapsUrl || '';
       document.getElementById('settingFreeKg').value = state.freeDeliveryKg;
       document.getElementById('settingNewPin').value = '';
       document.getElementById('settingFirebaseUrl').value = state.firebaseUrl || '';
@@ -1237,7 +1656,7 @@
               <img src="${img}" alt="${p.name}" class="w-12 h-9 rounded-lg object-cover bg-stone-100 shrink-0" />
               <div class="min-w-0">
                 <div class="font-bold text-sm text-brand-ink truncate">${p.name}</div>
-                <div class="text-[11px] text-stone-500">${CATEGORY_LABELS[p.category] || p.category} &bull; ${rateText}</div>
+                <div class="text-[11px] text-stone-500">${I18N.en.cat[p.category] || p.category} &bull; ${rateText}</div>
               </div>
             </div>
             <div class="flex items-center gap-1 shrink-0">
@@ -1280,6 +1699,17 @@
     }
 
     // ---- EVENT LISTENERS ----
+    document.getElementById('langEnBtn').addEventListener('click', () => {
+      state.lang = 'en';
+      try { localStorage.setItem(STORAGE_KEY_LANG, 'en'); } catch (e) {}
+      applyLanguage();
+    });
+    document.getElementById('langSwBtn').addEventListener('click', () => {
+      state.lang = 'sw';
+      try { localStorage.setItem(STORAGE_KEY_LANG, 'sw'); } catch (e) {}
+      applyLanguage();
+    });
+
     document.getElementById('productGrid').addEventListener('click', handleActionClick);
     document.getElementById('cartItemsList').addEventListener('click', handleActionClick);
 
@@ -1303,15 +1733,18 @@
     });
 
     document.getElementById('shareCatalogBtn').addEventListener('click', () => {
+      const waClean = state.whatsappPhone || DEFAULT_WA_PHONE;
       const shareData = {
         title: 'Nairobi Kuku Hub — Fresh Chicken & Cuts',
-        text: `Order fresh whole chicken & cuts directly on WhatsApp from Nairobi Kuku Hub (FREE bulk delivery from ${state.freeDeliveryKg} kg).`,
+        text: state.lang === 'sw'
+          ? `Agiza kuku mzima na vipande vibichi WhatsApp kutoka Nairobi Kuku Hub (Usafirishaji BURE kuanzia kg ${state.freeDeliveryKg}).`
+          : `Order fresh whole chicken & cuts directly on WhatsApp from Nairobi Kuku Hub (FREE bulk delivery from ${state.freeDeliveryKg} kg).`,
         url: window.location.href
       };
       if (navigator.share) {
         navigator.share(shareData).catch(() => {});
       } else {
-        copyTextFallback(window.location.href.startsWith('http') ? window.location.href : 'Nairobi Kuku Hub WhatsApp: +254 180 366788', 'Link copied to share!');
+        copyTextFallback(window.location.href.startsWith('http') ? window.location.href : `Nairobi Kuku Hub WhatsApp: ${waClean}`, state.lang === 'sw' ? 'Kiungo kimenakiliwa!' : 'Link copied to share!');
       }
     });
 
@@ -1334,13 +1767,14 @@
       state.cart = {};
       renderProducts();
       updateSummaryUI();
-      showToast('Order cleared');
+      showToast(state.lang === 'sw' ? 'Oda imefutwa' : 'Order cleared');
     });
 
     ['customerName', 'deliveryArea', 'customerPhone', 'backupPhone', 'mapsLinkInput', 'deliveryTime', 'paymentPref', 'orderNotes'].forEach((id) => {
       const el = document.getElementById(id);
       el.addEventListener('input', () => {
         el.classList.remove('border-brand-red', 'ring-2', 'ring-brand-red/30');
+        if (id === 'mapsLinkInput') updateMapsPinActions();
         saveCustomerProfile();
         renderDrawer();
       });
@@ -1350,16 +1784,19 @@
       });
     });
 
-    // GPS Location Pin Button
+    // GPS Location Pin Button & Actions
     document.getElementById('getGpsBtn').addEventListener('click', () => {
       const statusEl = document.getElementById('mapsLinkStatus');
       const btn = document.getElementById('getGpsBtn');
+      const tr = t();
       if (!navigator.geolocation) {
-        statusEl.textContent = 'GPS not supported in this browser — tap Open Maps and paste your pin link.';
+        statusEl.textContent = state.lang === 'sw'
+          ? 'GPS haifanyi kazi kwenye kivinjari hiki — bonyeza Fungua Maps kisha bandika kiungo.'
+          : 'GPS not supported in this browser — tap Open Maps and paste your pin link.';
         statusEl.classList.remove('hidden');
         return;
       }
-      btn.textContent = 'Locating...';
+      btn.textContent = tr.locating;
       btn.disabled = true;
       navigator.geolocation.getCurrentPosition(
         (pos) => {
@@ -1367,22 +1804,40 @@
           const lng = pos.coords.longitude.toFixed(6);
           const url = `https://www.google.com/maps?q=${lat},${lng}`;
           document.getElementById('mapsLinkInput').value = url;
-          statusEl.textContent = `Pinned location attached (${lat}, ${lng}).`;
+          statusEl.textContent = state.lang === 'sw'
+            ? `Eneo limeunganishwa (${lat}, ${lng}).`
+            : `Pinned location attached (${lat}, ${lng}).`;
           statusEl.classList.remove('hidden');
+          updateMapsPinActions();
           saveCustomerProfile();
           renderDrawer();
-          showToast('Google Maps location attached!');
-          btn.textContent = 'Use My Location';
+          showToast(state.lang === 'sw' ? 'Pin ya Google Maps imeunganishwa!' : 'Google Maps location attached!');
+          btn.textContent = tr.useLocation;
           btn.disabled = false;
         },
         () => {
-          statusEl.textContent = 'Could not access GPS. Allow location access or tap Open Maps to paste a link.';
+          statusEl.textContent = state.lang === 'sw'
+            ? 'Imeshindwa kupata GPS. Ruhusu location au bonyeza Fungua Maps kubandika kiungo.'
+            : 'Could not access GPS. Allow location access or tap Open Maps to paste a link.';
           statusEl.classList.remove('hidden');
-          btn.textContent = 'Use My Location';
+          btn.textContent = tr.useLocation;
           btn.disabled = false;
         },
         { enableHighAccuracy: true, timeout: 10000 }
       );
+    });
+
+    document.getElementById('copyPinBtn').addEventListener('click', () => {
+      const val = document.getElementById('mapsLinkInput').value.trim();
+      if (val) copyTextFallback(val, state.lang === 'sw' ? 'Kiungo cha Pin kimenakiliwa!' : 'Map pin link copied!');
+    });
+
+    document.getElementById('clearPinBtn').addEventListener('click', () => {
+      document.getElementById('mapsLinkInput').value = '';
+      document.getElementById('mapsLinkStatus').classList.add('hidden');
+      updateMapsPinActions();
+      saveCustomerProfile();
+      renderDrawer();
     });
 
     document.getElementById('sendWaBtn').addEventListener('click', (e) => {
@@ -1393,16 +1848,16 @@
         const missing = [];
         if (!addrEl.value.trim()) {
           addrEl.classList.add('border-brand-red', 'ring-2', 'ring-brand-red/30');
-          missing.push('delivery address');
+          missing.push(state.lang === 'sw' ? 'anwani yako' : 'delivery address');
         }
         if (!phoneEl.value.trim()) {
           phoneEl.classList.add('border-brand-red', 'ring-2', 'ring-brand-red/30');
-          missing.push('phone number');
+          missing.push(state.lang === 'sw' ? 'namba ya simu' : 'phone number');
         }
         if (missing.length > 0) {
           e.preventDefault();
-          showToast(`Please add your ${missing.join(' and ')} before sending.`);
-          (missing[0] === 'delivery address' ? addrEl : phoneEl).focus();
+          showToast(t().missingToast(missing));
+          (!addrEl.value.trim() ? addrEl : phoneEl).focus();
           return;
         }
         logOrderToGoogleSheet(false);
@@ -1410,7 +1865,7 @@
     });
 
     document.getElementById('copyOrderBtn').addEventListener('click', () => {
-      copyTextFallback(buildWhatsAppMessage(), 'Order message copied!');
+      copyTextFallback(buildWhatsAppMessage(), state.lang === 'sw' ? 'Ujumbe wa oda umenakiliwa!' : 'Order message copied!');
     });
 
     // Admin Modal Listeners
@@ -1572,27 +2027,58 @@
         renderAdminPricesTab();
         renderProducts();
         updateSummaryUI();
+        pushToFirebase(true);
         showToast('Product removed.');
       }
     });
 
     document.getElementById('adminSettingsForm').addEventListener('submit', (e) => {
       e.preventDefault();
+      const callPhone = document.getElementById('settingCallPhone').value.trim();
+      const waPhone = document.getElementById('settingWhatsappPhone').value.trim();
+      const storeMaps = document.getElementById('settingStoreMapsUrl').value.trim();
       const kg = Number(document.getElementById('settingFreeKg').value);
       const newPin = document.getElementById('settingNewPin').value.trim();
+
+      if (callPhone) state.callPhone = callPhone;
+      if (waPhone) state.whatsappPhone = waPhone;
+      state.storeMapsUrl = storeMaps;
       if (kg >= 1) state.freeDeliveryKg = Math.round(kg);
+
       if (newPin.length >= 4) {
         state.adminPin = newPin;
-        showToast('Settings & new PIN saved!');
+        showToast('Contacts, settings & new PIN saved!');
       } else if (newPin.length > 0) {
         showToast('PIN must be at least 4 digits.');
         return;
       } else {
-        showToast('Settings saved!');
+        showToast('Contacts & settings saved!');
       }
+
       saveStore();
+      syncContactLinks();
       updateSummaryUI();
+      pushToFirebase(true);
       document.getElementById('settingNewPin').value = '';
+    });
+
+    document.getElementById('cloudSyncForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      state.firebaseUrl = document.getElementById('settingFirebaseUrl').value.trim();
+      state.sheetsUrl = document.getElementById('settingSheetsUrl').value.trim();
+      saveStore();
+      updateCloudBadge();
+      showToast('Cloud URLs saved!');
+    });
+    document.getElementById('pullFirebaseBtn').addEventListener('click', () => pullFromFirebase(false));
+    document.getElementById('pushFirebaseBtn').addEventListener('click', () => pushToFirebase(false));
+    document.getElementById('testSheetsBtn').addEventListener('click', async () => {
+      if (!state.sheetsUrl) {
+        showToast('Save a Google Sheets Web App URL first.');
+        return;
+      }
+      const ok = await logOrderToGoogleSheet(true);
+      showToast(ok ? 'Test order sent to Google Sheet!' : 'Could not reach Sheet URL.');
     });
 
     document.getElementById('exportConfigBtn').addEventListener('click', () => {
@@ -1600,6 +2086,9 @@
         products: state.products,
         prices: state.prices,
         freeDeliveryKg: state.freeDeliveryKg,
+        callPhone: state.callPhone,
+        whatsappPhone: state.whatsappPhone,
+        storeMapsUrl: state.storeMapsUrl,
         adminPin: state.adminPin
       }, null, 2);
       const blob = new Blob([payload], { type: 'application/json' });
@@ -1625,8 +2114,12 @@
           state.products = data.products;
           state.prices = data.prices || {};
           state.freeDeliveryKg = Number(data.freeDeliveryKg) > 0 ? Number(data.freeDeliveryKg) : 20;
+          if (data.callPhone) state.callPhone = String(data.callPhone);
+          if (data.whatsappPhone) state.whatsappPhone = String(data.whatsappPhone);
+          if (typeof data.storeMapsUrl === 'string') state.storeMapsUrl = data.storeMapsUrl;
           if (data.adminPin) state.adminPin = String(data.adminPin);
           saveStore();
+          syncContactLinks();
           renderAdminPricesTab();
           renderAdminProductsTab();
           renderProducts();
@@ -1644,9 +2137,13 @@
       state.products = DEFAULT_PRODUCTS.map((p) => ({ ...p }));
       state.prices = {};
       state.freeDeliveryKg = 20;
+      state.callPhone = DEFAULT_CALL_PHONE;
+      state.whatsappPhone = DEFAULT_WA_PHONE;
+      state.storeMapsUrl = '';
       state.adminPin = DEFAULT_ADMIN_PIN;
       state.cart = {};
       saveStore();
+      syncContactLinks();
       renderAdminPricesTab();
       renderAdminProductsTab();
       renderProducts();
@@ -1664,30 +2161,9 @@
     if (savedCustomer.deliveryTime) document.getElementById('deliveryTime').value = savedCustomer.deliveryTime;
     if (savedCustomer.paymentPref) document.getElementById('paymentPref').value = savedCustomer.paymentPref;
 
-    // Cloud Sync Form Listeners
-    document.getElementById('cloudSyncForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      state.firebaseUrl = document.getElementById('settingFirebaseUrl').value.trim();
-      state.sheetsUrl = document.getElementById('settingSheetsUrl').value.trim();
-      saveStore();
-      updateCloudBadge();
-      showToast('Cloud URLs saved!');
-    });
-    document.getElementById('pullFirebaseBtn').addEventListener('click', () => pullFromFirebase(false));
-    document.getElementById('pushFirebaseBtn').addEventListener('click', () => pushToFirebase(false));
-    document.getElementById('testSheetsBtn').addEventListener('click', async () => {
-      if (!state.sheetsUrl) {
-        showToast('Save a Google Sheets Web App URL first.');
-        return;
-      }
-      const ok = await logOrderToGoogleSheet(true);
-      showToast(ok ? 'Test order sent to Google Sheet!' : 'Could not reach Sheet URL.');
-    });
-
     // Initial render
     updateCloudBadge();
-    renderProducts();
-    updateSummaryUI();
+    applyLanguage();
     if (getFirebaseEndpoint(state.firebaseUrl)) {
       pullFromFirebase(true);
     }
